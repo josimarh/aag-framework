@@ -3,7 +3,7 @@
 ## Versionamento
 - **0.x:** rascunhos, não normativos.
 - **1.0:** primeira versão normativa, depois de validação e revisão externa.
-- Versionamento semântico, com [Change Log](changelog.md) público a partir da versão 1.0.
+- Versionamento semântico, com [histórico de versões](changelog.md) público a partir da versão 1.0.
 
 ## Roadmap
 

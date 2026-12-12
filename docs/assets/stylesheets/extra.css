@@ -1,0 +1,112 @@
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: #0b1f3a;
+  --md-primary-fg-color--light: #1e3a5f;
+  --md-primary-fg-color--dark: #06121f;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+}
+
+[data-md-color-accent="custom"] {
+  --md-accent-fg-color: #0d9488;
+  --md-accent-fg-color--transparent: #0d94881a;
+}
+
+[data-md-color-scheme="slate"][data-md-color-accent="custom"] {
+  --md-accent-fg-color: #2dd4bf;
+  --md-accent-fg-color--transparent: #2dd4bf1a;
+}
+
+[data-md-color-scheme="slate"] .md-typeset a {
+  color: #5eead4;
+}
+
+/* Reading typography */
+.md-typeset {
+  font-size: 0.84rem;
+  line-height: 1.75;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset h2 {
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  margin-top: 2.2em;
+}
+
+.md-typeset h3 {
+  font-weight: 600;
+}
+
+.md-typeset table:not([class]) {
+  font-size: 0.74rem;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  font-weight: 600;
+}
+
+/* Home hero */
+.aag-hero {
+  padding: 2.5rem 0 2rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.aag-hero .headerlink {
+  display: none;
+}
+
+.md-typeset .aag-eyebrow {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .aag-hero h1 {
+  margin: 0.25em 0 0.3em;
+  font-size: 2.7rem;
+  line-height: 1.15;
+}
+
+.md-typeset .aag-thesis {
+  margin: 0 0 1.2rem;
+  font-size: 1.35rem;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.md-typeset .aag-lead {
+  max-width: 44rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .aag-meta {
+  font-size: 0.72rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .aag-signature {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .aag-hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .md-typeset .aag-thesis {
+    font-size: 1.1rem;
+  }
+}

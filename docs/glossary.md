@@ -1,4 +1,4 @@
-# Glossary
+# Glossário
 
 Glossário oficial do AAG. As definições completas estão na [Ontologia](core/ontology.md).
 

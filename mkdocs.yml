@@ -1,30 +1,29 @@
-site_name: AAG — Adaptive Access Governance
+site_name: AAG
 site_url: https://josimarh.github.io/aag-framework/
 site_description: Framework de governança adaptativa de acessos para identidades humanas, não humanas e agentes de IA.
 site_author: Josimar Hedler
-repo_url: https://github.com/josimarh/aag-framework
-repo_name: josimarh/aag-framework
-edit_uri: ""
-copyright: "© 2026 Josimar Hedler — AAG Core v0.2 (Draft, não normativo). Todos os direitos reservados."
+copyright: "© 2026 Josimar Hedler · AAG Core v0.2 (Draft, não normativo) · Todos os direitos reservados."
 
 theme:
   name: material
   language: pt-BR
-  icon:
-    logo: material/shield-key-outline
-    repo: fontawesome/brands/github
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Modo escuro
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Modo claro
@@ -37,6 +36,16 @@ theme:
     - search.highlight
     - search.suggest
     - toc.follow
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/josimarh/aag-framework
+      name: GitHub
 
 markdown_extensions:
   - admonition
@@ -58,10 +67,64 @@ markdown_extensions:
 plugins:
   - search:
       lang: pt
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: false
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: pt-BR
+          name: Português
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: Adaptive access governance framework for human, non-human and AI agent identities.
+          copyright: "© 2026 Josimar Hedler · AAG Core v0.2 (Draft, non-normative) · All rights reserved."
+          theme:
+            palette:
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/brightness-7
+                  name: Dark mode
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/brightness-4
+                  name: Light mode
+          nav_translations:
+            Início: Home
+            Framework: Framework
+            1. O problema: 1. The Problem
+            2. Proposta de valor: 2. Value Proposition
+            3. Escopo e limites: 3. Scope and Boundaries
+            4. Ontologia: 4. Ontology
+            5. Princípios: 5. Principles
+            6. Arquitetura conceitual: 6. Conceptual Architecture
+            7. Modelo de risco: 7. Risk Model
+            8. Modelo de decisão: 8. Decision Model
+            9. Compensating Controls: 9. Compensating Controls
+            10. SoD ampliada: 10. Extended SoD
+            11. Identity Domain Profiles: 11. Identity Domain Profiles
+            12. Aplicabilidade Enterprise: 12. Enterprise Applicability
+            13. Indicadores de resultado: 13. Outcome Indicators
+            14. Posicionamento e crosswalk: 14. Positioning and Crosswalk
+            15. Cenários de referência: 15. Reference Scenarios
+            16. Questões em aberto: 16. Open Issues
+            Glossário: Glossary
+            Roadmap: Roadmap
+            Histórico de versões: Change Log
+            Visão: Vision
 
 nav:
-  - Home: index.md
-  - AAG Core:
+  - Início: index.md
+  - Framework:
       - core/index.md
       - 1. O problema: core/problem.md
       - 2. Proposta de valor: core/value.md
@@ -73,13 +136,13 @@ nav:
       - 8. Modelo de decisão: core/decision-model.md
       - 9. Compensating Controls: core/compensating-controls.md
       - 10. SoD ampliada: core/sod.md
+      - 11. Identity Domain Profiles: core/identity-domains.md
       - 12. Aplicabilidade Enterprise: core/enterprise.md
       - 13. Indicadores de resultado: core/metrics.md
       - 14. Posicionamento e crosswalk: core/positioning.md
       - 15. Cenários de referência: core/scenarios.md
       - 16. Questões em aberto: core/open-issues.md
-  - Identity Domains: identity-domains.md
-  - Glossary: glossary.md
+  - Glossário: glossary.md
   - Roadmap: roadmap.md
-  - Change Log: changelog.md
+  - Histórico de versões: changelog.md
   - Visão: vision.md

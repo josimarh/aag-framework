@@ -1,5 +1,7 @@
 # AAG Core
 
+<p class="aag-meta">Josimar Hedler · Dezembro de 2026 · Versão 0.2 (Draft)</p>
+
 | | |
 |---|---|
 | **Versão** | 0.2 — Draft para revisão |
@@ -48,7 +50,7 @@ Princípios (P1…P10), requisitos (P1.1…), decisões (D1…D6) e gatilhos (T1
 8. [Modelo de decisão](decision-model.md)
 9. [Compensating Controls](compensating-controls.md)
 10. [Segregation of Duties ampliada](sod.md)
-11. [Identity Domain Profiles](../identity-domains.md)
+11. [Identity Domain Profiles](identity-domains.md)
 12. [Aplicabilidade Enterprise](enterprise.md)
 13. [Indicadores de resultado](metrics.md)
 14. [Posicionamento e crosswalk](positioning.md)
@@ -56,3 +58,7 @@ Princípios (P1…P10), requisitos (P1.1…), decisões (D1…D6) e gatilhos (T1
 16. [Questões em aberto](open-issues.md)
 17. [Governança do framework e roadmap](../roadmap.md)
 18. [Declaração de visão](../vision.md)
+
+## Como citar
+
+> Hedler, J. (2026). *AAG Core — Adaptive Access Governance*, versão 0.2 (Draft). https://josimarh.github.io/aag-framework/

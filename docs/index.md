@@ -4,20 +4,20 @@ hide:
   - toc
 ---
 
-# AAG — Adaptive Access Governance
+<div class="aag-hero" markdown>
 
-<p style="font-size:1.4em; font-weight:300; margin-top:-0.5em;"><em>Every access is a risk decision with an expiration date.</em></p>
+<p class="aag-eyebrow">Framework · AAG Core v0.2 — Draft</p>
 
-O **AAG** é um framework de governança adaptativa de acessos para organizações Enterprise. Ele define **como decidir** se um acesso continua apropriado, **quem decide**, **com que critério**, **por quanto tempo** e **quando decidir novamente**. Aplica-se a identidades humanas, não humanas e agentes de IA.
+# Adaptive Access Governance
 
-[Conheça o AAG Core](core/index.md){ .md-button .md-button--primary }
+<p class="aag-thesis">Todo acesso é uma decisão de risco com prazo de validade.</p>
+
+<p class="aag-lead">O AAG é um framework de governança de acessos para organizações Enterprise. Ele define <strong>como decidir</strong> se um acesso continua apropriado, <strong>quem decide</strong>, <strong>com que critério</strong>, <strong>por quanto tempo</strong> e <strong>quando decidir novamente</strong>, para identidades humanas, não humanas e agentes de IA.</p>
+
+[Ler o AAG Core](core/index.md){ .md-button .md-button--primary }
 [Princípios](core/principles.md){ .md-button }
-[Roadmap](roadmap.md){ .md-button }
 
-!!! warning "Status: AAG Core v0.2 — Draft"
-    Este conteúdo está em consolidação e **não é normativo** até a publicação da versão 1.0, que ocorrerá após validação e revisão externa.
-
----
+</div>
 
 ## O problema
 
@@ -28,8 +28,6 @@ As organizações não conseguem demonstrar, de forma contínua e defensável, q
 | **Normas e frameworks** | NIST, ISO, COBIT, CIS | **O que** deve ser controlado |
 | **Lacuna — AAG** | — | **Como decidir** se um acesso específico é apropriado |
 | **Tecnologia** | IGA, PAM, IdP, CIEM, ITDR | **Como** executar e automatizar controles |
-
----
 
 ## Pilares do framework
 
@@ -65,11 +63,9 @@ As organizações não conseguem demonstrar, de forma contínua e defensável, q
 
     Uma lógica comum, com perfis específicos para cada domínio de identidade.
 
-    [:octicons-arrow-right-24: Identity Domains](identity-domains.md)
+    [:octicons-arrow-right-24: Identity Domain Profiles](core/identity-domains.md)
 
 </div>
-
----
 
 ## Da governança estática à governança adaptativa
 
@@ -83,6 +79,7 @@ As organizações não conseguem demonstrar, de forma contínua e defensável, q
 | Responsabilidade **difusa** | Toda identidade resolve para um **humano responsável** |
 | Humanos, NHI e IA em **silos** | **Lógica comum** com perfis por domínio |
 
----
+!!! warning "Status: AAG Core v0.2 — Draft"
+    Este conteúdo está em consolidação e **não é normativo** até a publicação da versão 1.0, que ocorrerá após validação e revisão externa.
 
-<p style="text-align:center;"><strong>AAG — Adaptive Access Governance</strong><br/><em>From Static Access Control to Adaptive Access Governance.</em></p>
+<p class="aag-signature"><strong>AAG — Adaptive Access Governance</strong><br/><em>From Static Access Control to Adaptive Access Governance.</em><br/><span class="aag-meta">Josimar Hedler · Dezembro de 2026</span></p>

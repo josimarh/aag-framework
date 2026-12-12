@@ -1,4 +1,4 @@
-# Change Log
+# Histórico de versões
 
 ## v0.2 — Dezembro de 2026 (Draft)
 Reestruturação completa do AAG Core após avaliação crítica.

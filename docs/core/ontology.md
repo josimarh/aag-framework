@@ -85,7 +85,7 @@ A sequência de identidades em nome das quais uma ação é executada. Exemplo: 
 O privilégio que a identidade efetivamente consegue exercer, considerando a delegação, a herança e a composição de permissões.
 
 **Autonomy Level**
-O grau em que um agente executa ações sem intervenção humana prévia (ver [Identity Domains](../identity-domains.md#113-autonomy-levels-preliminar)).
+O grau em que um agente executa ações sem intervenção humana prévia (ver [Identity Domain Profiles](identity-domains.md#113-autonomy-levels-preliminar)).
 
 **Capability Combination**
 O conjunto de capacidades simultaneamente disponíveis para uma identidade. É a base para identificar combinações tóxicas (ver [seção 10](sod.md)).
