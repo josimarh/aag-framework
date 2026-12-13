@@ -19,6 +19,7 @@
 1. **Primeiro, o whitepaper** do AAG Core, versionado e em inglês.
 2. **Depois, o Knowledge Hub**, publicando no lançamento apenas: Core, Glossary, Roadmap e Change Log.
 3. **Revisão pública** e submissão a comunidades e eventos especializados em identidade.
+4. **Artigo científico** em periódico internacional com revisão por pares, conforme o [plano de pesquisa](research-plan.md).
 
 ## Decisões pendentes de governança
 - Licença: recomenda-se avaliar uma licença aberta, como CC BY 4.0.

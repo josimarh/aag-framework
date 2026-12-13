@@ -119,6 +119,7 @@ plugins:
             16. Questões em aberto: 16. Open Issues
             Glossário: Glossary
             Roadmap: Roadmap
+            Plano de pesquisa: Research Plan
             Histórico de versões: Change Log
             Visão: Vision
 
@@ -144,5 +145,6 @@ nav:
       - 16. Questões em aberto: core/open-issues.md
   - Glossário: glossary.md
   - Roadmap: roadmap.md
+  - Plano de pesquisa: research-plan.md
   - Histórico de versões: changelog.md
   - Visão: vision.md
