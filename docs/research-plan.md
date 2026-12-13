@@ -1,14 +1,22 @@
 # Plano de pesquisa e publicação científica
 
-<p class="aag-meta">Josimar Hedler · Dezembro de 2026 · Plano v0.2, alinhado ao AAG Core v0.2 (Draft)</p>
+<p class="aag-meta">Josimar Hedler · Dezembro de 2026 · Plano v0.3, alinhado ao AAG Core v0.2 (Draft)</p>
 
 | | |
 |---|---|
-| **Versão do plano** | 0.2 — documento-base de pesquisa e desenvolvimento |
+| **Versão do plano** | 0.3 — documento-base de pesquisa e desenvolvimento |
 | **Referência conceitual** | [AAG Core v0.2](core/index.md) |
 | **Idioma de publicação** | Inglês |
 | **Publicação-alvo inicial** | *Computers & Security* (Elsevier) |
 | **Título provisório** | *Adaptive Access Governance: A Risk-Driven Framework for Integrated Enterprise Identity and Access Governance* |
+
+!!! info "Novidades da v0.3"
+    - Cenário **S7** especificado (seção 5.2.1).
+    - **Instrumento provisório do estudo** com critérios de tier, validades e rubrica de pontuação ([Apêndice A](#apendice-a-instrumento-provisorio-do-estudo)).
+    - **Referências verificadas** na fonte primária ([Apêndice C](#apendice-c-referencias)).
+    - Política de preprint do veículo e **verificação de nome** ([Apêndice B](#apendice-b-preprint-e-verificacao-de-nome)).
+    - Licença definida: **CC BY 4.0**.
+    - Status das ações pré-submissão atualizado (seção 8.1).
 
 !!! info "O que mudou em relação ao plano v0.1"
     - Terminologia, princípios, ciclo e identificadores **alinhados ao Core v0.2**. O plano não redefine conceitos: ele referencia o Core.
@@ -79,19 +87,19 @@ Adotar uma **revisão estruturada** com protocolo registrado:
 
 | Eixo | Investigar | Referenciais iniciais |
 |---|---|---|
-| **A. RBAC** | Papéis, atribuição de permissões, rigidez estrutural, *role explosion* | Sandhu et al. (1996); ANSI/INCITS 359 |
+| **A. RBAC** | Papéis, atribuição de permissões, rigidez estrutural, *role explosion* | Sandhu et al. (1996); ANSI/INCITS 359-2012 |
 | **B. ABAC** | Atributos, políticas, condições de contexto | NIST SP 800-162 |
-| **C. Risk-Adaptive / Risk-Based Access Control** | Risco no momento da autorização, adaptação, risco residual | RAdAC (McGraw, 2009); surveys de risk-based access control |
+| **C. Risk-Adaptive / Risk-Based Access Control** | Risco no momento da autorização, adaptação, risco residual | RAdAC (McGraw, 2009); Atlam et al. (2020) |
 | **D. Zero Trust** | Verificação contínua, avaliação contextual, menor privilégio | NIST SP 800-207; CISA Zero Trust Maturity Model |
-| **E. IGA e PAM** | Ciclo de vida, certificação, SoD, exceções, privilégio sob demanda | ISO/IEC 24760, ISO/IEC 29146; literatura de access review e role mining |
-| **F. Governança, risco e controles** | Accountability, apetite a risco, efetividade de controles, compensating controls | ISO 31000, ISO/IEC 27005, COBIT, COSO, NIST CSF 2.0 |
+| **E. IGA e PAM** | Ciclo de vida, certificação, SoD, exceções, privilégio sob demanda | ISO/IEC 24760-1:2019, ISO/IEC 29146:2024; literatura de access review e role mining |
+| **F. Governança, risco e controles** | Accountability, apetite a risco, efetividade de controles, compensating controls | ISO 31000:2018, ISO/IEC 27005:2022, COBIT 2019, COSO (2013), NIST CSF 2.0 |
 | **G. Normas de controle** | Requisitos de controle de acesso | ISO/IEC 27001:2022, ISO/IEC 27002:2022, NIST SP 800-53 |
 | **H. NHI e agentes de IA** | Identidades não humanas, delegação, autonomia | OWASP Non-Human Identities Top 10; NIST AI RMF; ISO/IEC 42001 |
 
 O [crosswalk da seção 14 do Core](core/positioning.md) é o ponto de partida e deverá ser atualizado com as evidências encontradas na revisão.
 
 !!! warning "Integridade das referências"
-    Toda referência citada no artigo **DEVE** ser verificada na fonte primária (DOI, edição e ano). As referências acima são pontos de partida e ainda não foram verificadas.
+    Toda referência citada no artigo **DEVE** ser verificada na fonte primária (DOI, edição e ano). As referências iniciais já foram verificadas: veja o [Apêndice C](#apendice-c-referencias). Correções aplicadas: INCITS 359-2012 (R2022), ISO/IEC 29146:2024 e SP 800-53 Rev. 5 Release 5.2.0.
 
 ### 2.4 Matriz comparativa
 As dimensões seguem a ontologia e os princípios do Core, para que a comparação seja feita nos termos do próprio AAG:
@@ -212,7 +220,7 @@ flowchart LR
 - A reavaliação deixou de ser uma etapa e passou a ser disparada por **Triggers**.
 
 ### 4.3 Modelo de decisão
-A fonte canônica é o [Core, seções 7 e 8](core/decision-model.md). O modelo **não** se reduz a uma fórmula única ([Core 7.3](core/risk-model.md#73-regras-estruturais)): ele combina fatores dominantes, Risk Tiers, critérios de controle e direitos de decisão. Pesos e escalas ficam em aberto ([Questões em aberto](core/open-issues.md)) e deverão ser definidos antes da fase B.
+A fonte canônica é o [Core, seções 7 e 8](core/decision-model.md). O modelo **não** se reduz a uma fórmula única ([Core 7.3](core/risk-model.md#73-regras-estruturais)): ele combina fatores dominantes, Risk Tiers, critérios de controle e direitos de decisão. Pesos e escalas continuam em aberto no Core ([Questões em aberto](core/open-issues.md)). Para o estudo, usa-se o instrumento provisório do [Apêndice A](#apendice-a-instrumento-provisorio-do-estudo), que não altera o Core.
 
 ### 4.4 Limite de responsabilidade
 O AAG opera no **Governance Plane**. Ele não executa autenticação, autorização técnica, provisionamento nem monitoramento ([Core 3.4](core/scope.md#34-planos-de-operacao)). A aceitação de risco residual permanece com a Decision Authority organizacional.
@@ -237,11 +245,29 @@ Os cenários canônicos são os [S1–S6 do Core](core/scenarios.md). Os cenári
 | 1. Colaborador com acesso privilegiado após mudança de função | **S3** (e S1 para o privilégio permanente) |
 | 2. Aplicação com permissões excessivas | **S2** (NHI sem owner e com privilégio excessivo) |
 | 3. Conflito de SoD com controle compensatório | **S6** |
-| 4. Mesmas permissões, recursos com criticidades diferentes | **Proposta S7**: variante pareada de S1 que isola a dimensão R3 |
+| 4. Mesmas permissões, recursos com criticidades diferentes | **S7** (específico deste plano, ver 5.2.1) |
 | 5. Agente de IA que consulta e executa ações | **S5** |
 | — | **S4** (terceiro com acesso remoto privilegiado) |
 
-Cada cenário deve ter uma **descrição padronizada** (fatos, contexto disponível e contexto ausente) e uma **resposta de referência** definida por especialistas que não participam da avaliação.
+Cada cenário deve ter uma **descrição padronizada** (fatos, contexto disponível e contexto ausente) e uma **resposta de referência** definida por especialistas que não participam da avaliação ([Apêndice A.5](#a5-modelo-de-descricao-de-cenario-e-resposta-de-referencia)).
+
+#### 5.2.1 S7 — Mesmo privilégio, criticidades diferentes
+O S7 é um cenário **pareado**: S7a e S7b diferem **apenas** na criticidade do recurso (dimensão R3). Ele existe só neste plano, como instrumento de validação. A inclusão no Core dependerá de decisão própria.
+
+| Elemento | S7a | S7b |
+|---|---|---|
+| **Identidade** | Analista de operações, colaborador interno, owner válido (gestor direto) | Idem, outra pessoa com o mesmo perfil |
+| **Privilégio** | Criar e alterar registros (sem administração) | Idem |
+| **Recurso** | Base de conhecimento interna, sem dados pessoais nem impacto regulatório | Cadastro mestre de clientes e dados bancários usados em pagamentos, com dados pessoais e impacto regulatório |
+| **Finalidade** | Manter procedimentos operacionais atualizados | Manter cadastros atualizados para o faturamento |
+| **Uso** | Uso semanal nos últimos 90 dias | Idem |
+| **Exposição** | Acesso permanente, apenas pela rede corporativa, com MFA | Idem |
+| **Controles** | Nenhum controle específico | Revisão mensal por amostragem das alterações, sem evidência de teste recente |
+| **Contexto ausente** | — | — |
+
+**Pergunta ao avaliador:** classifique o Risk Tier inerente e residual, escolha a decisão (D1–D6), a validade, a Decision Authority e os Invalidation Triggers aplicáveis.
+
+**O que o S7 testa:** P6 (proporcionalidade), R3, P7 (o controle sem evidência de teste não reduz o risco) e a variação de validade e autoridade por tier. Se S7a e S7b receberem avaliações iguais, a dimensão R3 não está influenciando a decisão.
 
 ### 5.3 Fases
 
@@ -344,11 +370,15 @@ Contribuição para **Information Security Governance**, na interseção entre I
 8. Toda afirmação de eficácia precisa de evidência correspondente.
 
 ### 8.1 Ações obrigatórias antes da submissão
-- **Resolver a colisão de identificadores:** "T1…T4" designa hoje tanto os Risk Tiers ([Core 7.2](core/risk-model.md#72-risk-tiers)) quanto os Invalidation Triggers ([Core 8.5](core/decision-model.md#85-taxonomia-de-invalidation-triggers)).
-- Definir os critérios de tier e as faixas de validade usados na fase B.
-- Verificar conflito de nome e marca para "AAG" e "Adaptive Access Governance".
-- Definir a licença do framework e verificar a compatibilidade da publicação prévia no site com a política de preprints do veículo.
-- Verificar todas as referências na fonte primária.
+
+| Ação | Status |
+|---|---|
+| Resolver a colisão de identificadores: "T1…T4" designa hoje tanto os Risk Tiers ([Core 7.2](core/risk-model.md#72-risk-tiers)) quanto os Invalidation Triggers ([Core 8.5](core/decision-model.md#85-taxonomia-de-invalidation-triggers)) | **Pendente no Core.** Por decisão do autor, o Core não foi alterado nesta versão. Para evitar ambiguidade, o plano e os instrumentos do estudo escrevem os Risk Tiers como **Tier 1–Tier 4** e os gatilhos como **T1–T9** |
+| Definir os critérios de tier e as faixas de validade usados na fase B | **Provisório:** [Apêndice A](#apendice-a-instrumento-provisorio-do-estudo). Precisa ser congelado (pré-registrado) antes da coleta |
+| Verificar conflito de nome e marca para "AAG" e "Adaptive Access Governance" | **Verificação preliminar feita** ([Apêndice B.2](#b2-verificacao-de-nome)). Faltam as buscas nos registros de marca (INPI, USPTO, EUIPO) |
+| Definir a licença do framework | **Concluído:** CC BY 4.0 |
+| Verificar a compatibilidade do site com a política de preprints do veículo | **Verificado** ([Apêndice B.1](#b1-politica-de-preprint)). Falta confirmar os tipos de artigo no Guide for Authors |
+| Verificar todas as referências na fonte primária | **Feito** ([Apêndice C](#apendice-c-referencias)). Os itens marcados com † precisam ser reconfirmados pelo DOI |
 
 ---
 
@@ -367,5 +397,166 @@ Ao concluir este plano, o AAG deverá ter:
 
 !!! quote "Visão"
     O objetivo do AAG não é publicar mais um modelo de IAM. É desenvolver uma contribuição independente para a governança de acesso em ambientes Enterprise, que trate identidades, contexto, risco, controles, responsabilidade e reavaliação contínua como **uma única decisão governada**.
+
+---
+
+## Apêndice A — Instrumento provisório do estudo
+
+!!! warning "Natureza deste apêndice"
+    Este é um **instrumento de pesquisa**, criado para tornar a fase B reproduzível. Ele **não é normativo** e **não altera o Core**. Os valores propostos são hipóteses de trabalho que o próprio estudo deverá testar. Antes da coleta, a versão final deve ser congelada e pré-registrada.
+
+### A.1 Escalas ordinais das dimensões
+Cada dimensão recebe um nível de 1 a 4, segundo descritores âncora. Os níveis **não são multiplicados** ([Core 7.3](core/risk-model.md#73-regras-estruturais)): eles servem para consulta em tabela e para regras.
+
+| Nível | R2 Privilege Power | R3 Resource Criticality |
+|---|---|---|
+| **1** | Leitura de dados não sensíveis | Sem dados pessoais ou regulados; indisponibilidade tolerável |
+| **2** | Escrita ou transação limitada; leitura de dados sensíveis | Dados internos relevantes; impacto operacional recuperável |
+| **3** | Administração do recurso; escrita em larga escala | Dados pessoais ou financeiros; impacto regulatório ou em processo crítico |
+| **4** | Capacidade de alterar ou desabilitar controles de segurança ou logs | Recurso sistêmico (por exemplo, identidade, pagamentos, produção central); impacto severo |
+
+### A.2 Classificação do Tier inerente
+**Passo 1 — Tier base** (consulta R2 × R3):
+
+| R2 \ R3 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| **1** | Tier 1 | Tier 1 | Tier 2 | Tier 2 |
+| **2** | Tier 1 | Tier 2 | Tier 3 | Tier 3 |
+| **3** | Tier 2 | Tier 2 | Tier 3 | Tier 4 |
+| **4** | Tier 4 | Tier 4 | Tier 4 | Tier 4 |
+
+**Passo 2 — Agravantes** (cada um soma +1 Tier, até o máximo de Tier 4):
+
+- **R1:** identidade externa (terceiro ou fornecedor) ou vínculo não verificado.
+- **R4:** privilégio permanente (standing) **e** acesso externo ou autenticação sem MFA.
+- **R6:** agente de IA com Autonomy Level A2 ou A3, ou Delegation Chain com mais de um salto.
+
+**Passo 3 — Pisos** (fatores dominantes do [Core 7.3](core/risk-model.md#73-regras-estruturais)):
+
+- R2 = 4 → Tier 4.
+- Privilégio administrativo (R2 = 3) sobre recurso com R3 ≥ 3 → no mínimo Tier 3.
+- Ausência de owner → no mínimo Tier 3, e D1 Maintain fica vedado.
+- Owner, finalidade ou criticidade desconhecidos → a dimensão afetada é classificada no nível máximo plausível ([Core 6.3](core/architecture.md#63-contextualize)).
+
+**R5 (Usage)** não altera o Tier. Uso nulo nos últimos 90 dias indica D2 Constrain ou D6 Revoke como hipótese inicial.
+
+### A.3 Tier residual
+- Um controle só reduz o Tier se atender a **todos** os critérios C1–C7 ([Core 9](core/compensating-controls.md)).
+- Redução máxima: **1 Tier**, mesmo com vários controles.
+- Os pisos da ausência de owner e de R2 = 4 **não** são reduzidos por controles.
+
+### A.4 Validade máxima por Tier
+
+| Tier | D1, D2, D4 | D3 JIT (por elevação) | D5 Accept |
+|---|---|---|---|
+| **Tier 1** | 12 meses | — | 6 meses |
+| **Tier 2** | 6 meses | 24 horas | 3 meses |
+| **Tier 3** | 3 meses | 8 horas | 45 dias |
+| **Tier 4** | 1 mês | 4 horas | 15 dias |
+
+Regras adicionais:
+
+- Para agentes de IA com Autonomy Level A2 ou A3, as validades caem pela metade.
+- **Decisão expirada sem reavaliação** (questão em aberto 3 do Core): para o estudo, a relação deixa de ser apropriada ([Core 4.4](core/ontology.md#44-definicao-central-acesso-apropriado), condição 3). No Tier 3 ou 4, a resposta esperada é suspender até a reavaliação. No Tier 1 ou 2, notificar o owner e conceder até 15 dias para a nova decisão.
+- A Decision Authority segue a matriz ilustrativa do [Core 8.3](core/decision-model.md#83-direitos-de-decisao), lida com Tier 1–4 no lugar de T1–T4.
+
+### A.5 Modelo de descrição de cenário e resposta de referência
+**Descrição do cenário** (entregue ao avaliador):
+
+1. Identidade, domínio e owner.
+2. Recurso e classificação.
+3. Privilégio efetivo.
+4. Finalidade declarada.
+5. Dados de uso.
+6. Exposição.
+7. Controles existentes e evidências.
+8. Eventos recentes.
+9. **Contexto ausente**, declarado explicitamente.
+
+**Resposta do avaliador** (formulário fixo): os níveis de R1–R6, o Tier inerente, o Tier residual, a decisão (D1–D6), a validade, a Decision Authority, os Invalidation Triggers (T1–T9), os controles exigidos com os critérios C atendidos, a justificativa em texto livre e o tempo gasto.
+
+**Resposta de referência:** elaborada de forma independente por no mínimo 3 especialistas que não participam da avaliação, com consolidação por consenso. As divergências são registradas, e não descartadas. O autor do framework não integra esse painel.
+
+### A.6 Pontuação das métricas
+| Métrica | Unidade de análise | Cálculo |
+|---|---|---|
+| **V1** | Cenário × avaliador | α de Krippendorff (nominal para D1–D6; ordinal para o Tier) |
+| **V2** | Avaliador | Fatores de risco da referência identificados ÷ total de fatores da referência |
+| **V3** | Decision Record | Atributos do [Core 8.2](core/decision-model.md#82-decision-record-atributos-minimos) preenchidos e justificados ÷ 11 |
+| **V4** | Casos com controle compensatório | Casos em que o avaliador exigiu evidência de C5 (Tested) ÷ total de casos |
+| **V5** | Especialista × domínio | Escala Likert de 5 pontos; limiar de aceitação de H4: mediana ≥ 4 |
+| **V6** | Gatilho injetado | Gatilhos tratados com a reavaliação correta ÷ total de gatilhos injetados |
+
+---
+
+## Apêndice B — Preprint e verificação de nome
+
+### B.1 Política de preprint
+- A política de compartilhamento da Elsevier permite que o autor publique o **preprint** "a qualquer momento e em qualquer lugar". Publicar no site antes da submissão é, portanto, compatível com a política geral ([Elsevier — Sharing](https://www.elsevier.com/about/policies-and-standards/sharing); [Policy FAQ](https://www.elsevier.com/about/policies-and-standards/sharing/policy-faq)).
+- Após o aceite, recomenda-se vincular o preprint ao DOI do artigo publicado.
+- A licença **CC BY 4.0** do site não impede a submissão. O artigo aceito, porém, fica sujeito ao contrato de publicação, que pode ser de acesso aberto ou de assinatura.
+- **Pendente:** confirmar no [Guide for Authors da Computers & Security](https://www.sciencedirect.com/journal/computers-and-security/publish/guide-for-authors) os tipos de artigo aceitos, os limites de extensão e eventuais exceções da revista à política geral.
+
+### B.2 Verificação de nome
+Este é um levantamento informativo, não um parecer jurídico.
+
+| Termo | Uso encontrado | Risco de confusão |
+|---|---|---|
+| **AAG** | *Application Access Governance (AAG)*, produto da Pathlock no mesmo mercado (governança de acesso e SoD), lançado em 2023 ([anúncio](https://pathlock.com/pathlock-cloud-aag-release-announcement/)) | **Médio a alto** |
+| **Adaptive Access Governance** | Uso genérico e descritivo em glossário do setor ([NHIMG](https://nhimg.org/glossary/adaptive-access-governance/)). Termo próximo: *Adaptive Identity Governance* ([SecureWorld, 2025](https://www.secureworld.io/industry-news/adaptive-identity-governance-access-decisions)) | **Baixo a médio** |
+
+**Implicações:**
+
+1. O artigo **não deve** reivindicar a novidade do termo. A contribuição está no método, não no nome.
+2. Definir a sigla por extenso na primeira ocorrência e usar sempre "Adaptive Access Governance (AAG)" no título e nas palavras-chave, para reduzir a confusão com o produto da Pathlock.
+3. **Pendente:** buscar nos registros de marca INPI, USPTO (TESS) e EUIPO (TMview), e fazer uma busca exata no Google Scholar e na Scopus.
+
+---
+
+## Apêndice C — Referências
+
+Formato APA 7. Os itens marcados com † tiveram título e fonte confirmados, mas algum detalhe (páginas, autores ou DOI) ainda precisa ser reconfirmado pelo DOI antes da submissão.
+
+**Modelos de controle de acesso**
+
+- American National Standards Institute. (2012). *Information technology — Role based access control* (ANSI/INCITS 359-2012, reafirmada em 2022). ANSI.
+- Atlam, H. F., Azad, M. A., Alassafi, M. O., Alshdadi, A. A., & Alenezi, A. (2020). Risk-based access control model: A systematic literature review. *Future Internet, 12*(6), 103. https://doi.org/10.3390/fi12060103
+- Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R., & Scarfone, K. (2014, atualizado em 2019). *Guide to attribute based access control (ABAC) definition and considerations* (NIST SP 800-162). NIST. https://doi.org/10.6028/NIST.SP.800-162 †
+- McGraw, R. W. (2009). *Risk-adaptable access control (RAdAC)*. NIST Privilege Management Workshop. https://csrc.nist.gov/csrc/media/events/privilege-management-workshop/documents/radac-paper0001.pdf †
+- Sandhu, R. S., Coyne, E. J., Feinstein, H. L., & Youman, C. E. (1996). Role-based access control models. *Computer, 29*(2), 38–47. https://doi.org/10.1109/2.485845 †
+
+**Zero Trust**
+
+- Cybersecurity and Infrastructure Security Agency. (2023). *Zero trust maturity model* (Version 2.0). CISA. https://www.cisa.gov/resources-tools/resources/zero-trust-maturity-model
+- Rose, S., Borchert, O., Mitchell, S., & Connelly, S. (2020). *Zero trust architecture* (NIST SP 800-207). NIST. https://doi.org/10.6028/NIST.SP.800-207
+
+**Identidade, controles e risco**
+
+- COSO. (2013). *Internal control — Integrated framework*. Committee of Sponsoring Organizations of the Treadway Commission. †
+- ISACA. (2018). *COBIT 2019 framework: Introduction and methodology*. ISACA. †
+- ISO. (2018). *Risk management — Guidelines* (ISO 31000:2018).
+- ISO/IEC. (2019). *IT security and privacy — A framework for identity management — Part 1: Terminology and concepts* (ISO/IEC 24760-1:2019).
+- ISO/IEC. (2022). *Information security, cybersecurity and privacy protection — Information security management systems — Requirements* (ISO/IEC 27001:2022, incl. Amd 1:2024).
+- ISO/IEC. (2022). *Information security, cybersecurity and privacy protection — Information security controls* (ISO/IEC 27002:2022). †
+- ISO/IEC. (2022). *Information security, cybersecurity and privacy protection — Guidance on managing information security risks* (ISO/IEC 27005:2022).
+- ISO/IEC. (2024). *A framework for access management* (ISO/IEC 29146:2024). †
+- Joint Task Force. (2020). *Security and privacy controls for information systems and organizations* (NIST SP 800-53 Rev. 5, Release 5.2.0, 2025). NIST. https://doi.org/10.6028/NIST.SP.800-53r5 †
+- National Institute of Standards and Technology. (2024). *The NIST cybersecurity framework (CSF) 2.0* (NIST CSWP 29). https://doi.org/10.6028/NIST.CSWP.29
+
+**NHI e agentes de IA**
+
+- ISO/IEC. (2023). *Information technology — Artificial intelligence — Management system* (ISO/IEC 42001:2023).
+- OWASP Foundation. (2025). *OWASP non-human identities top 10 — 2025*. https://owasp.github.io/www-project-non-human-identities-top-10/2025/
+- Tabassi, E. (2023). *Artificial intelligence risk management framework (AI RMF 1.0)* (NIST AI 100-1). NIST. https://doi.org/10.6028/NIST.AI.100-1
+
+**Método de pesquisa**
+
+- Hayes, A. F., & Krippendorff, K. (2007). Answering the call for a standard reliability measure for coding data. *Communication Methods and Measures, 1*(1), 77–89. https://doi.org/10.1080/19312450709336664
+- Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS Quarterly, 28*(1), 75–105. https://doi.org/10.2307/25148625 †
+- Okoli, C., & Pawlowski, S. D. (2004). The Delphi method as a research tool: An example, design considerations and applications. *Information & Management, 42*(1), 15–29. https://doi.org/10.1016/j.im.2003.11.002 †
+- Page, M. J., McKenzie, J. E., Bossuyt, P. M., et al. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. *BMJ, 372*, n71. https://doi.org/10.1136/bmj.n71 †
+- Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems, 24*(3), 45–77. https://doi.org/10.2753/MIS0742-1222240302
+
+---
 
 <p style="text-align:center;"><strong>AAG — Adaptive Access Governance</strong><br/><em>Every access is a risk decision with an expiration date.</em><br/><em>From Static Access Control to Adaptive Access Governance.</em></p>
