@@ -19,6 +19,7 @@
 1. **First, the whitepaper** of the AAG Core, versioned and in English.
 2. **Then, the Knowledge Hub**, publishing at launch only: Core, Glossary, Roadmap and Change Log.
 3. **Public review** and submission to identity-focused communities and events.
+4. **Scientific paper** in a peer-reviewed international journal, following the [research plan](research-plan.md).
 
 ## Pending governance decisions
 - License: an open license such as CC BY 4.0 is recommended for evaluation.
