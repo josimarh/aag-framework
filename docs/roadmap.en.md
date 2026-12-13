@@ -21,7 +21,9 @@
 3. **Public review** and submission to identity-focused communities and events.
 4. **Scientific paper** in a peer-reviewed international journal, following the [research plan](research-plan.md).
 
-## Pending governance decisions
-- License: an open license such as CC BY 4.0 is recommended for evaluation.
+## Governance decisions
+- **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (decided in December 2026).
+
+### Pending
 - Name and trademark clearance for "AAG" and "Adaptive Access Governance".
 - Contribution and external review model.

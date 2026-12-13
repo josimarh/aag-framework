@@ -2,7 +2,7 @@ site_name: AAG
 site_url: https://josimarh.github.io/aag-framework/
 site_description: Framework de governança adaptativa de acessos para identidades humanas, não humanas e agentes de IA.
 site_author: Josimar Hedler
-copyright: "© 2026 Josimar Hedler · AAG Core v0.2 (Draft, não normativo) · Todos os direitos reservados."
+copyright: "© 2026 Josimar Hedler · AAG Core v0.2 (Draft, não normativo) · Licenciado sob <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
 
 theme:
   name: material
@@ -81,7 +81,7 @@ plugins:
           name: English
           build: true
           site_description: Adaptive access governance framework for human, non-human and AI agent identities.
-          copyright: "© 2026 Josimar Hedler · AAG Core v0.2 (Draft, non-normative) · All rights reserved."
+          copyright: "© 2026 Josimar Hedler · AAG Core v0.2 (Draft, non-normative) · Licensed under <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
           theme:
             palette:
               - media: "(prefers-color-scheme: light)"

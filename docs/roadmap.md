@@ -21,7 +21,9 @@
 3. **Revisão pública** e submissão a comunidades e eventos especializados em identidade.
 4. **Artigo científico** em periódico internacional com revisão por pares, conforme o [plano de pesquisa](research-plan.md).
 
-## Decisões pendentes de governança
-- Licença: recomenda-se avaliar uma licença aberta, como CC BY 4.0.
+## Decisões de governança
+- **Licença:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (decidida em dezembro de 2026).
+
+### Pendentes
 - Verificação de conflito de nome e marca para "AAG" e "Adaptive Access Governance".
 - Modelo de contribuição e de revisão externa.
