@@ -9,7 +9,8 @@ flowchart TB
     PV["Privilege"] --> AR
     PU["Purpose"] --> AR
     OW["Accountable Owner"] --> AR
-    AR --> DEC["Access Decision"]
+    AR -->|coberta por| DEC["Access Decision"]
+    DEC --> SC["Decision Scope<br/>Individual · Class"]
     DEC --> JU["Justification"]
     DEC --> VA["Validity"]
     DEC --> IT["Invalidation Triggers"]
@@ -24,7 +25,7 @@ flowchart TB
 A unidade fundamental de análise do AAG. É a associação entre uma **Identity**, um **Resource** e um **Privilege**, estabelecida para uma **Purpose**, sob a responsabilidade de um **Accountable Owner**. Toda governança no AAG incide sobre Access Relationships, nunca sobre "acessos" genéricos.
 
 **Identity**
-Qualquer entidade, humana, não humana ou agente de IA, capaz de se autenticar ou de ser representada para obter acesso.
+Qualquer entidade, humana, não humana ou agente de IA, capaz de se autenticar ou de ser representada para obter acesso. Contas, credenciais e sessões são meios pelos quais uma identidade exerce acesso; não são, por si só, unidades de governança do AAG (ver [glossário](../glossary.md)).
 
 **Resource**
 Sistema, dado, aplicação, infraestrutura, API, ferramenta ou capacidade sobre a qual se exerce acesso.
@@ -33,13 +34,21 @@ Sistema, dado, aplicação, infraestrutura, API, ferramenta ou capacidade sobre 
 O conjunto de ações que a identidade pode executar sobre o recurso. Pode ser expresso como entitlement, papel, permissão, escopo ou capacidade.
 
 **Purpose (Finalidade)**
-A razão de negócio ou operacional declarada que justifica a existência da relação.
+A razão de negócio ou operacional declarada que justifica a existência da relação. Pode ser declarada individualmente ou herdada de uma Class Decision.
 
 **Accountable Owner**
-O humano responsável pela existência e pelo uso adequado de uma identidade ou relação de acesso. Para identidades humanas, normalmente é o gestor. Para NHI e agentes de IA, é o responsável pelo sistema ou pelo agente.
+O humano responsável pela existência e pelo uso adequado de uma identidade ou relação de acesso. O owner da **identidade** responde por sua existência (para humanos, normalmente o gestor; para NHI e agentes de IA, o responsável pelo sistema ou pelo agente). O owner da **relação** responde pela adequação daquele acesso (normalmente o owner do recurso ou da classe de acesso). Podem ser pessoas diferentes.
 
 **Access Decision**
-O ato formal e registrado que determina o tratamento de uma Access Relationship. É o principal objeto governado pelo AAG.
+O ato formal e registrado que determina o tratamento de uma ou mais Access Relationships. É o principal objeto governado pelo AAG.
+
+**Decision Scope**
+O conjunto de relações coberto por uma Access Decision:
+
+- **Individual Decision:** cobre uma única Access Relationship.
+- **Class Decision:** cobre todas as relações que atendem a um critério de pertencimento explícito (por exemplo, papel, área, tipo de identidade ou recurso).
+
+O Decision Scope é o mecanismo que permite aplicar o AAG em escala (ver [seção 8.6](decision-model.md#86-decision-scope-individual-e-class-decisions)).
 
 **Justification**
 A fundamentação da decisão, que relaciona finalidade, risco, controles e contexto.
@@ -51,7 +60,7 @@ O período durante o qual uma decisão é considerada vigente. **Nenhuma decisã
 Um evento ou condição que suspende a validade de uma decisão e exige reavaliação antes do prazo.
 
 **Decision Authority**
-O papel com legitimidade para tomar determinada decisão, conforme o nível de risco envolvido.
+O papel com legitimidade para tomar determinada decisão, conforme o nível de risco envolvido. Distingue-se do Accountable Owner: o owner responde pela relação; a Decision Authority decide sobre ela. Em níveis de risco baixos, podem coincidir.
 
 **Evidence**
 O registro verificável que demonstra o que foi decidido, por quem, com base em quê e com qual resultado.
@@ -71,7 +80,7 @@ O nível de risco que a organização aceita, definido pela camada GOVERN. É a 
 Uma medida preventiva, detectiva ou corretiva que reduz a probabilidade ou o impacto do uso indevido de um acesso.
 
 **Compensating Control**
-Um controle adotado quando o tratamento ideal (por exemplo, remover um conflito de SoD) não é viável. Precisa atender aos critérios da [seção 9](compensating-controls.md).
+Um controle adotado quando o tratamento ideal (por exemplo, remover um conflito de SoD) não é viável. Precisa atender aos critérios e ao método de verificação da [seção 9](compensating-controls.md).
 
 **Risk Acceptance**
 A decisão formal de manter um risco residual acima do esperado. Tem dono, justificativa e prazo de validade reduzido.
@@ -96,8 +105,8 @@ O conjunto de capacidades simultaneamente disponíveis para uma identidade. É a
     Uma Access Relationship é **apropriada** (*appropriate*) quando, simultaneamente:
 
     1. possui um **Accountable Owner** válido;
-    2. possui uma **Purpose** declarada e vigente;
-    3. está coberta por uma **Access Decision** dentro da **Validity**;
+    2. possui uma **Purpose** declarada e vigente, própria ou herdada de uma Class Decision;
+    3. está coberta por uma **Access Decision** vigente, individual ou por classe, dentro da **Validity**;
     4. tem **Residual Risk** dentro do apetite definido ou coberto por uma **Risk Acceptance** vigente;
     5. não possui **Invalidation Trigger** pendente de tratamento.
 

@@ -6,7 +6,7 @@ hide:
 
 <div class="aag-hero" markdown>
 
-<p class="aag-eyebrow">Framework · AAG Core v0.2 — Draft</p>
+<p class="aag-eyebrow">Framework · AAG Core v0.3 — Draft</p>
 
 # Adaptive Access Governance
 
@@ -79,7 +79,7 @@ As organizações não conseguem demonstrar, de forma contínua e defensável, q
 | Responsabilidade **difusa** | Toda identidade resolve para um **humano responsável** |
 | Humanos, NHI e IA em **silos** | **Lógica comum** com perfis por domínio |
 
-!!! warning "Status: AAG Core v0.2 — Draft"
+!!! warning "Status: AAG Core v0.3 — Draft"
     Este conteúdo está em consolidação e **não é normativo** até a publicação da versão 1.0, que ocorrerá após validação e revisão externa.
 
 <p class="aag-signature"><strong>AAG — Adaptive Access Governance</strong><br/><em>From Static Access Control to Adaptive Access Governance.</em><br/><span class="aag-meta">Josimar Hedler · Dezembro de 2026</span></p>

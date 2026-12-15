@@ -1,4 +1,4 @@
-# 8. Decision Model — Logic
+# 8. Decision Model
 
 ## 8.1 Decision taxonomy (closed)
 Every Access Decision **MUST** result in exactly one of the six decisions below.
@@ -21,13 +21,13 @@ Every Access Decision **MUST** result in exactly one of the six decisions below.
 ## 8.2 Decision Record — minimum attributes
 Every Access Decision **MUST** record:
 
-1. The Access Relationship (identity, resource, privilege).
+1. The **Decision Scope**: individual (the Access Relationship) or class (the membership criterion).
 2. The decision (D1–D6).
 3. The Purpose.
 4. The Accountable Owner.
-5. The Risk Tier, inherent and residual.
+5. The Risk Tier, inherent and residual, and the steps that justify it ([section 7.4](risk-model.md#74-classification-method-preliminary)).
 6. The controls considered and the evidence of effectiveness for each.
-7. The Justification.
+7. The Justification, including assumptions made due to missing data.
 8. The Decision Authority (who decided and in what role).
 9. The decision date and the Validity.
 10. The applicable Invalidation Triggers.
@@ -38,16 +38,17 @@ The matrix below is **illustrative**. Each organization defines its own in the G
 
 | Risk Tier | Maintain / Constrain / JIT / Revoke | Compensate | Accept |
 |---|---|---|---|
-| **T1** | Owner or automated policy | Owner | Resource owner |
-| **T2** | Owner + resource owner | Resource owner + Security | Risk management |
-| **T3** | Resource owner + Security | Security + Risk management | Accountable risk executive |
-| **T4** | Security + Accountable executive | Accountable executive + Risk management | Risk committee or equivalent |
+| **RT1** | Owner or automated Class Decision | Owner | Resource owner |
+| **RT2** | Owner + resource owner | Resource owner + Security | Risk management |
+| **RT3** | Resource owner + Security | Security + Risk management | Accountable risk executive |
+| **RT4** | Security + Accountable executive | Accountable executive + Risk management | Risk committee or equivalent |
 
 **Invariant rules:**
 
 - The beneficiary of an access **MUST NOT** be the Decision Authority for their own relationship.
 - An AI agent **MUST NOT** be the Decision Authority for any relationship, including its own.
 - The authority to accept a risk **MUST** be higher than the authority to maintain a risk within appetite.
+- A Class Decision **MUST** be made by the authority corresponding to the highest risk level it covers.
 
 ## 8.4 Validity
 - Maximum validity is defined per Risk Tier in the GOVERN layer.
@@ -59,15 +60,34 @@ The matrix below is **illustrative**. Each organization defines its own in the G
 
 | ID | Category | Examples |
 |---|---|---|
-| **T1** | Identity | Role change, transfer, termination, end of contract, loss of owner |
-| **T2** | Resource | Criticality or data reclassification, change of resource owner |
-| **T3** | Privilege | Privilege change, new inheritance, change in effective privilege |
-| **T4** | Usage | Dormancy, use outside the purpose, anomalous pattern |
-| **T5** | Control | Failed test, deactivation or change of a control the decision depends on |
-| **T6** | Risk signal | Incident, compromised credential, identity threat alert |
-| **T7** | AI and automation | Change of model, tools, Autonomy Level or Delegation Chain |
-| **T8** | Time | Validity expiration |
-| **T9** | Regulatory and organizational | New regulatory requirement, reorganization, merger or acquisition |
+| **TR1** | Identity | Role change, transfer, termination, end of contract, loss of owner |
+| **TR2** | Resource | Criticality or data reclassification, change of resource owner |
+| **TR3** | Privilege | Privilege change, new inheritance, change in effective privilege |
+| **TR4** | Usage | Dormancy, use outside the purpose, anomalous pattern |
+| **TR5** | Control | Failed test, deactivation or change of a control the decision depends on |
+| **TR6** | Risk signal | Incident, compromised credential, identity threat alert |
+| **TR7** | AI and automation | Change of model, tools, Autonomy Level or Delegation Chain |
+| **TR8** | Time | Validity expiration |
+| **TR9** | Regulatory and organizational | New regulatory requirement, reorganization, merger or acquisition |
 
-!!! note "Naming note"
-    Identifiers T1–T9 in this table refer to **triggers**, while T1–T4 in [section 7.2](risk-model.md#72-risk-tiers) refer to **Risk Tiers**. In version 1.0 the prefixes will be differentiated (for example, **RT1–RT4** for tiers and **TR1–TR9** for triggers).
+## 8.6 Decision Scope — Individual and Class Decisions
+A large organization has millions of access relationships. Deciding each one individually is unfeasible and would create exactly the review fatigue AAG aims to eliminate. AAG therefore distinguishes two decision scopes.
+
+**Class Decision:** covers every relationship that meets an explicit membership criterion.
+
+> *Example:* "Finance analysts receive read access to the Accounts Payable module of the ERP. Purpose: monthly reconciliation. Maximum level covered: RT1. Validity per RT1. Authority: ERP owner."
+
+**Requirements:**
+
+- A Class Decision **MUST** record: membership criterion, resources and privileges covered, Purpose, maximum risk level covered, Validity, Decision Authority and Invalidation Triggers.
+- RT1 and RT2 relationships **SHOULD** be governed by Class Decisions.
+- RT3 and RT4 relationships **MUST** have an Individual Decision.
+- A relationship **leaves class coverage** and requires an individual decision when it:
+    - no longer meets the membership criterion;
+    - exceeds the maximum risk level covered by the class;
+    - presents a dominant factor ([section 7.4](risk-model.md#74-classification-method-preliminary));
+    - is hit by an Invalidation Trigger specific to it.
+- Renewal of a Class Decision **MUST** reassess the class as a whole, including sample-based verification of the relationships it covers.
+- Automation executes the Class Decision; accountability remains with the Decision Authority that approved it (P6.4).
+
+**Effect on scale:** most of an organization's relationships can be covered by a much smaller number of Class Decisions. Individual human decision effort concentrates on exceptions and on RT3 and RT4, where the risk justifies the effort.

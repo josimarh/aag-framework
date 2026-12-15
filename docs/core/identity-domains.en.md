@@ -9,7 +9,7 @@ The Profiles will be separate documents. The Core establishes their essential di
 | **Lifecycle** | Months to years, driven by HR | Variable, driven by systems | Seconds to years, often ephemeral |
 | **Typical owner** | Manager | System or application owner | Agent or solution owner |
 | **Relative scale** | Baseline | Often far larger than human | Growing |
-| **Dominant triggers** | T1, T4 | T2, T3, T5 | T3, T6, T7 |
+| **Dominant triggers** | TR1, TR4 | TR2, TR3, TR5 | TR3, TR6, TR7 |
 | **Characteristic risk** | Privilege accumulation, SoD conflict | Static credentials, missing owner, excessive privilege | Autonomous action, delegation, capability combination, manipulation through malicious input |
 | **Periodic review** | Useful as a complement | Limited | Insufficient; event-driven reassessment prevails |
 
@@ -17,7 +17,7 @@ The Profiles will be separate documents. The Core establishes their essential di
 - **AI.1** Every agent **MUST** have a human Accountable Owner (P1).
 - **AI.2** When acting on behalf of a user, the agent's effective privilege **SHOULD** be the **intersection** of the agent's and the user's privileges. The agent **MUST NOT** allow the user to exceed their own privileges.
 - **AI.3** Accountability **MUST NOT** be diluted across chains of agents (P1.2).
-- **AI.4** Changes of model, tools or autonomy level **MUST** be Invalidation Triggers (T7).
+- **AI.4** Changes of model, tools or autonomy level **MUST** be Invalidation Triggers (TR7).
 - **AI.5** An agent **MUST NOT** expand its own privileges or approve the expansion of another agent's privileges.
 
 ## 11.3 Autonomy Levels (preliminary)

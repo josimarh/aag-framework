@@ -29,10 +29,11 @@ Os princípios do AAG são **normativos**: cada um gera requisitos verificáveis
 
 **Fundamento:** Sem finalidade não há critério para julgar necessidade, excesso ou desvio.
 
-- **P2.1** Toda Access Relationship de risco moderado ou superior **DEVE** ter uma Purpose declarada.
-- **P2.2** O uso de um acesso fora da finalidade declarada **DEVERIA** ser tratado como Invalidation Trigger.
+- **P2.1** Toda Access Relationship **DEVE** ter uma Purpose declarada, própria ou herdada de uma Class Decision (ver [seção 8.6](decision-model.md#86-decision-scope-individual-e-class-decisions)).
+- **P2.2** Relações de nível RT3 ou superior **DEVEM** ter Purpose declarada individualmente.
+- **P2.3** O uso de um acesso fora da finalidade declarada **DEVERIA** ser tratado como Invalidation Trigger.
 
-**Evidência esperada:** finalidade registrada na decisão e vinculada à relação.
+**Evidência esperada:** finalidade registrada na decisão (individual ou por classe) e vinculada à relação.
 
 ### P3. Bounded Validity
 **Enunciado:** Toda decisão de acesso tem prazo de validade.
@@ -82,7 +83,8 @@ Os princípios do AAG são **normativos**: cada um gera requisitos verificáveis
 
 - **P6.1** A organização **DEVE** classificar as Access Relationships em níveis de risco (Risk Tiers).
 - **P6.2** A Decision Authority **DEVE** ser compatível com o Risk Tier.
-- **P6.3** Relações de baixo risco **DEVERIAM** ser governadas preferencialmente por política automatizada, reservando a decisão humana para riscos mais altos.
+- **P6.3** Relações de baixo risco **DEVERIAM** ser governadas por Class Decisions executadas por política automatizada, reservando a decisão individual para riscos mais altos.
+- **P6.4** A automação executa decisões; ela **NÃO DEVE** substituir a Decision Authority. Toda decisão automatizada **DEVE** ser rastreável até a Class Decision e até a autoridade humana que a aprovou.
 
 **Evidência esperada:** critérios de classificação, matriz de direitos de decisão e distribuição das decisões por nível.
 

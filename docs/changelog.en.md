@@ -1,5 +1,19 @@
 # Change Log
 
+## v0.3 — December 2026 (Draft)
+Practical applicability: scale, risk classification, control evidence, differentiation and a reference implementation.
+
+- **Decision Scope** (Individual and Class Decisions) in the ontology and decision model, with rules for leaving a class; RT3 and RT4 require individual decisions.
+- **Preliminary qualitative risk classification method** (dominant factors, baseline matrix, modifiers and residual), with a worked example. No weights or scores.
+- Usage (R5) reinterpreted as evidence of need; Control Effectiveness (R7) separated from inherent risk.
+- **Compensating control verification method** (design and operating effectiveness tests, evidence types, detective controls) and the distinction between Compensate and Accept.
+- Section 14 rewritten: what is inherited, adapted and proposed; comparison with IGA; official references.
+- Scenarios S2, S5 and S6 walked end to end, and identified limits.
+- Enterprise adoption roadmap (12.5).
+- **Annex A** — reference implementation on Microsoft Entra ID (informative).
+- Fixes: Risk Tiers renamed RT1–RT4 and triggers TR1–TR9; Purpose required for every relationship (own or inherited), individual from RT3 (P2); new P6.4 on automation and accountability; distinction between identity owner and relationship owner.
+- Glossary expanded with decision terms, control testing terms and related technical terms (account, credential, principal, session).
+
 ## v0.2 — December 2026 (Draft)
 Complete restructuring of the AAG Core following a critical review.
 

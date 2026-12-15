@@ -2,7 +2,7 @@ site_name: AAG
 site_url: https://josimarh.github.io/aag-framework/
 site_description: Framework de governança adaptativa de acessos para identidades humanas, não humanas e agentes de IA.
 site_author: Josimar Hedler
-copyright: "© 2026 Josimar Hedler · AAG Core v0.2 (Draft, não normativo) · Licenciado sob <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
+copyright: "© 2026 Josimar Hedler · AAG Core v0.3 (Draft, não normativo) · Licenciado sob <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
 
 theme:
   name: material
@@ -81,7 +81,7 @@ plugins:
           name: English
           build: true
           site_description: Adaptive access governance framework for human, non-human and AI agent identities.
-          copyright: "© 2026 Josimar Hedler · AAG Core v0.2 (Draft, non-normative) · Licensed under <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
+          copyright: "© 2026 Josimar Hedler · AAG Core v0.3 (Draft, non-normative) · Licensed under <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
           theme:
             palette:
               - media: "(prefers-color-scheme: light)"
@@ -114,9 +114,11 @@ plugins:
             11. Identity Domain Profiles: 11. Identity Domain Profiles
             12. Aplicabilidade Enterprise: 12. Enterprise Applicability
             13. Indicadores de resultado: 13. Outcome Indicators
-            14. Posicionamento e crosswalk: 14. Positioning and Crosswalk
+            14. Posicionamento e diferenciação: 14. Positioning and Differentiation
             15. Cenários de referência: 15. Reference Scenarios
             16. Questões em aberto: 16. Open Issues
+            Implementação: Implementation
+            Anexo A — Microsoft Entra ID: Annex A — Microsoft Entra ID
             Glossário: Glossary
             Roadmap: Roadmap
             Plano de pesquisa: Research Plan
@@ -140,9 +142,11 @@ nav:
       - 11. Identity Domain Profiles: core/identity-domains.md
       - 12. Aplicabilidade Enterprise: core/enterprise.md
       - 13. Indicadores de resultado: core/metrics.md
-      - 14. Posicionamento e crosswalk: core/positioning.md
+      - 14. Posicionamento e diferenciação: core/positioning.md
       - 15. Cenários de referência: core/scenarios.md
       - 16. Questões em aberto: core/open-issues.md
+  - Implementação:
+      - Anexo A — Microsoft Entra ID: annex/entra-id.md
   - Glossário: glossary.md
   - Roadmap: roadmap.md
   - Plano de pesquisa: research-plan.md

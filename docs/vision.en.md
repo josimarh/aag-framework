@@ -12,4 +12,4 @@ AAG exists to make that decision **explicit, proportional, verifiable and contin
 
 ---
 
-*AAG project reference document. Version 0.2, non-normative. The structures, rules and taxonomies presented here reflect the direction consolidated as of December 2026 and are subject to validation, external review and evolution before the release of version 1.0.*
+*AAG project reference document. Version 0.3, non-normative. The structures, rules and taxonomies presented here reflect the direction consolidated as of December 2026 and are subject to validation, external review and evolution before the release of version 1.0.*

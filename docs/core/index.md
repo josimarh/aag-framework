@@ -1,10 +1,10 @@
 # AAG Core
 
-<p class="aag-meta">Josimar Hedler · Dezembro de 2026 · Versão 0.2 (Draft)</p>
+<p class="aag-meta">Josimar Hedler · Dezembro de 2026 · Versão 0.3 (Draft)</p>
 
 | | |
 |---|---|
-| **Versão** | 0.2 — Draft para revisão |
+| **Versão** | 0.3 — Draft para revisão |
 | **Data** | Dezembro de 2026 |
 | **Status** | Em consolidação. Não normativo até a versão 1.0. |
 | **Idioma** | Rascunho em português. A versão normativa oficial será em inglês. |
@@ -36,7 +36,7 @@ Nos trechos normativos, os termos abaixo têm significado preciso, equivalente �
 Os termos oficiais do framework ficam em inglês, mesmo no texto em português, para garantir consistência internacional. Exemplos: *Access Relationship*, *Access Decision*, *Trigger*.
 
 ### 0.4 Identificadores
-Princípios (P1…P10), requisitos (P1.1…), decisões (D1…D6) e gatilhos (T1…T9) têm identificadores estáveis, para permitir referência, rastreabilidade e crosswalk.
+Princípios (P1…P10), requisitos (P1.1…), decisões (D1…D6), Risk Tiers (RT1…RT4), gatilhos (TR1…TR9), dimensões de risco (R1…R7) e critérios de controle compensatório (C1…C7) têm identificadores estáveis, para permitir referência, rastreabilidade e crosswalk.
 
 ## Estrutura do Core
 
@@ -61,4 +61,4 @@ Princípios (P1…P10), requisitos (P1.1…), decisões (D1…D6) e gatilhos (T1
 
 ## Como citar
 
-> Hedler, J. (2026). *AAG Core — Adaptive Access Governance*, versão 0.2 (Draft). https://josimarh.github.io/aag-framework/
+> Hedler, J. (2026). *AAG Core — Adaptive Access Governance*, versão 0.3 (Draft). https://josimarh.github.io/aag-framework/

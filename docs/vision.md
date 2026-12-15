@@ -12,4 +12,4 @@ O AAG existe para tornar essa decisão **explícita, proporcional, verificável 
 
 ---
 
-*Documento de referência do projeto AAG. Versão 0.2, não normativa. As estruturas, regras e taxonomias aqui apresentadas representam o direcionamento consolidado até dezembro de 2026 e estão sujeitas a validação, revisão externa e evolução antes da publicação da versão 1.0.*
+*Documento de referência do projeto AAG. Versão 0.3, não normativa. As estruturas, regras e taxonomias aqui apresentadas representam o direcionamento consolidado até dezembro de 2026 e estão sujeitas a validação, revisão externa e evolução antes da publicação da versão 1.0.*

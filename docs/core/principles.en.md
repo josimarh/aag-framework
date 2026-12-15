@@ -29,10 +29,11 @@ AAG principles are **normative**: each one produces verifiable requirements and 
 
 **Rationale:** Without a purpose, there is no criterion to judge necessity, excess or deviation.
 
-- **P2.1** Every Access Relationship of moderate or higher risk **MUST** have a declared Purpose.
-- **P2.2** Use of an access outside its declared purpose **SHOULD** be treated as an Invalidation Trigger.
+- **P2.1** Every Access Relationship **MUST** have a declared Purpose, either its own or inherited from a Class Decision (see [section 8.6](decision-model.md#86-decision-scope-individual-and-class-decisions)).
+- **P2.2** Relationships at RT3 or higher **MUST** have an individually declared Purpose.
+- **P2.3** Use of an access outside its declared purpose **SHOULD** be treated as an Invalidation Trigger.
 
-**Expected evidence:** purpose recorded in the decision and linked to the relationship.
+**Expected evidence:** purpose recorded in the decision (individual or class) and linked to the relationship.
 
 ### P3. Bounded Validity
 **Statement:** Every access decision has an expiration date.
@@ -82,7 +83,8 @@ AAG principles are **normative**: each one produces verifiable requirements and 
 
 - **P6.1** The organization **MUST** classify Access Relationships into risk levels (Risk Tiers).
 - **P6.2** The Decision Authority **MUST** be compatible with the Risk Tier.
-- **P6.3** Low-risk relationships **SHOULD** preferably be governed by automated policy, reserving human decisions for higher risks.
+- **P6.3** Low-risk relationships **SHOULD** be governed by Class Decisions executed through automated policy, reserving individual decisions for higher risks.
+- **P6.4** Automation executes decisions; it **MUST NOT** replace the Decision Authority. Every automated decision **MUST** be traceable to its Class Decision and to the human authority that approved it.
 
 **Expected evidence:** classification criteria, decision rights matrix and distribution of decisions by tier.
 
